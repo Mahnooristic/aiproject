@@ -6,7 +6,8 @@ workflows:
     instance_type: mac_mini_m2
 
     environment:
-      flutter: stable
+     flutter: stable
+     java: 17
 
     scripts:
       - name: Install Flutter dependencies
