@@ -1,0 +1,23 @@
+
+workflows:
+  android-apk:
+    name: Smart Timetable AI APK
+    max_build_duration: 60
+    instance_type: linux_x2
+
+    environment:
+      flutter: stable
+
+    scripts:
+      - name: Install Flutter dependencies
+        script: |
+          cd mobile_app
+          flutter pub get
+
+      - name: Build Android APK
+        script: |
+          cd mobile_app
+          flutter build apk --release --dart-define-from-file=config/development.json
+
+    artifacts:
+      - mobile_app/build/app/outputs/flutter-apk/app-release.apk
