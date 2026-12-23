@@ -1,0 +1,30 @@
+# Runtime (backend + database + ai_engine foundation)
+fastapi==0.168.0
+uvicorn[standard]==0.54.0
+pydantic==2.13.5
+pydantic-settings==2.16.4
+pymongo==4.20.3
+redis==8.2.0
+celery==5.7.0
+python-multipart==0.0.32
+# Authentication: without these three the API cannot start (app/core/security.py, modules/auth/schemas.py)
+PyJWT==2.15.1
+argon2-cffi==25.1.0
+email-validator==2.4.0   # pydantic EmailStr
+tzdata==2026.6
+# AI engine: dataset inspection (Phase 01), document classification and validation (Phase 04)
+pymupdf==2.2
+openpyxl==3.1.5
+xlrd==2.0.2
+Pillow==13.0.0
+numpy==2.5.3
+opencv-python-headless==5.0.0.93
+pytesseract==0.3.13   # also needs the tesseract binary (apt: tesseract-ocr; Windows: UB-Mannheim installer)
+# Timetable extraction (Phase 05)
+pdfplumber==0.11.10   # fallback ruling-line reader for PDFs whose lines PyMuPDF cannot see
+pandas==3.0.5         # CSV reading (delimiter sniffing)
+# Personal timetable matching (Phase 06)
+rapidfuzz==3.14.7     # faculty name similarity
+# Optional, NOT installed by default (model weights must be downloaded; see docs/PHASE_05_REPORT.md):
+#   paddleocr / paddlepaddle (PaddleOCR, PP-StructureV3), transformers + torch (Table Transformer),
+#   a Qwen-VL compatible HTTP endpoint (VLM_ENDPOINT)

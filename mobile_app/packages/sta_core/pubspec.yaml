@@ -1,0 +1,7 @@
+name: sta_core
+description: Pure-Dart core of the Smart Timetable AI app (environment, API envelope, errors, health models). No Flutter dependency, so it is testable with the plain Dart SDK.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"

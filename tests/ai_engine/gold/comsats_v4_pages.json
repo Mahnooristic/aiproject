@@ -1,0 +1,94 @@
+{
+  "_about": "Hand transcription of seven pages of the supplied COMSATS Vehari Fall-2026 V-4 timetable, typed by reading the rendered page images (not produced by the extractor). One record per class as a student experiences it: a lab drawn over two slots (merged cell, or two identical adjacent lab cells) is ONE record. Columns: day, start, end, subject as printed, room as printed, teacher as printed, class type, annotations.",
+  "pages": [
+    {"page": 1, "section_id": "BCS-FA26-1A", "enrollment": null, "home_rooms": ["CS-4", "CS-3", "CS-2", "CS-5"], "lectures": [
+      ["Monday", "08:30", "10:00", "Pre Calculas I (Medical)", "SE-1", "Dr. Muhammad Amjad(Math)", "lecture", []],
+      ["Monday", "11:30", "13:00", "Exploring Quanititative Skills", "CS LAB-5", "Faiza Shakoor(Mth)", "lecture", []],
+      ["Monday", "13:30", "15:00", "Programming Fundamentals", "SE-3", "Dr.Rab Nawaz(CS)", "lecture", []],
+      ["Tuesday", "08:30", "10:00", "Functional English", "SE-2", "Iram Gul(HUM)", "lecture", []],
+      ["Tuesday", "10:00", "11:30", "Programming Fundamentals", "CS-5", "Dr.Rab Nawaz(CS)", "lecture", []],
+      ["Tuesday", "11:30", "13:00", "Application of ICT(2 Hrs.)/ITC", "CS-5", "Dr.Rehan Ashraf(CS)", "extended", ["2Hrs"]],
+      ["Tuesday", "13:30", "16:30", "Application of ICT-Lab/ITC", "CS LAB-1", "Mariam Fiaz(CS)", "laboratory", []],
+      ["Thursday", "08:30", "10:00", "Pre Calculas I (Medical)", "CS-5", "Dr. Muhammad Amjad(Math)", "lecture", []],
+      ["Thursday", "11:30", "13:00", "Fundamentals of Sociology(2Hrs)", "CS-3", "Dr. Zoobia Abbas(HUM)", "extended", ["2Hrs"]],
+      ["Thursday", "13:30", "15:00", "Exploring Quanititative Skills", "CS-2", "Faiza Shakoor(Mth)", "lecture", []],
+      ["Friday", "08:30", "10:00", "Functional English", "CS-2", "Iram Gul(HUM)", "lecture", []],
+      ["Friday", "13:30", "16:30", "Programming Fundamentals-Lab", "CS LAB-2", "Dr.Rab Nawaz(CS)", "laboratory", []]
+    ]},
+    {"page": 7, "section_id": "BCS-SP25-4A", "enrollment": null, "home_rooms": ["CS-6", "CS-7", "CS-8", "CS-9"], "lectures": [
+      ["Tuesday", "08:30", "10:00", "Multivariable Calculus", "CS-7", "M. Sadaqat Talha(Mth)", "lecture", []],
+      ["Tuesday", "13:30", "16:30", "Computer Networks-Lab", "SE LAB-2", "Dewan Qaseem (CS)", "laboratory", []],
+      ["Wednesday", "11:30", "13:00", "Multivariable Calculus", "CS LAB-1", "M. Sadaqat Talha(Mth)", "lecture", []],
+      ["Wednesday", "13:30", "15:00", "Information Security(2 CR)", "CS-2", "Hina Javed(CS)", "lecture", ["2Cr"]],
+      ["Thursday", "10:00", "13:00", "Artificial Inteligence -Lab", "CS LAB-2", "Muhammad Jawad Rafiq(CS)", "laboratory", []],
+      ["Thursday", "13:30", "15:00", "Computer Networks(2Hrs)", "CS-6", "Dewan Qaseem (CS)", "extended", ["2Hrs"]],
+      ["Friday", "08:30", "11:30", "Information Security-Lab", "CS LAB-6", "Hina Javed(CS)", "laboratory", []],
+      ["Friday", "13:30", "15:00", "Artificial Inteligence(2Hrs)", "CS-11", "Muhammad Jawad Rafiq(CS)", "extended", ["2Hrs"]]
+    ]},
+    {"page": 15, "section_id": "BCS-FA23-7A", "enrollment": null, "home_rooms": ["CS-12"], "lectures": [
+      ["Monday", "10:00", "13:00", "Introduction to Computer Architecture-Lab", "CS LAB-4", "Dr.Qaizar Javed(CS)", "laboratory", []],
+      ["Monday", "13:30", "15:00", "Parallel and Distributed Computing-2Hrs", "CS-5", "Rizwan Ali (CS)", "extended", ["2Hrs"]],
+      ["Monday", "15:00", "16:30", "Human Resource Management", "CS-8", "Dr. Nargis (MS)", "lecture", []],
+      ["Tuesday", "10:00", "11:30", "Human Resource Management", "SE-1", "Dr. Nargis (MS)", "lecture", []],
+      ["Tuesday", "11:30", "13:00", "Software Project Mangagement(2Hrs)", "CS LAB-1", "Mamoona Alam (cs)", "extended", ["2Hrs"]],
+      ["Tuesday", "13:30", "16:30", "Compiler Construction-Lab", "SE LAB-1", "Ume Habiba (CS)", "laboratory", []],
+      ["Wednesday", "08:30", "11:30", "Parallel and Distributed Computing-Lab", "CS LAB-6", "Iqra Andleeb(CS)", "laboratory", []],
+      ["Wednesday", "13:30", "15:00", "Compiler Construction(2Hrs)", "SE-3", "Ume Habiba (CS)", "extended", ["2Hrs"]],
+      ["Thursday", "08:30", "11:30", "Software Project Mangagement-Lab", "CS LAB-4", "Hina Javed(CS)", "laboratory", []],
+      ["Thursday", "11:30", "13:00", "Introduction to Computer Architecture-2Cr", "CS-10", "Dr.Qaizar Javed(CS)", "lecture", ["2Cr"]]
+    ]},
+    {"page": 23, "section_id": "BSE-SP26-2", "enrollment": 25, "home_rooms": ["SE-1", "SE-2", "SE-3", "SE-4"], "lectures": [
+      ["Monday", "08:30", "10:00", "Discrete Structures", "CS-5", "Ayesha Mubashra(CS)", "lecture", []],
+      ["Monday", "10:00", "11:30", "Technical and Business Writing", "SE-4", "Ambreen Razaq(Hum)", "lecture", []],
+      ["Monday", "15:00", "16:30", "Expository Writing", "CS-6", "Qaisar Abbas (Hum)", "lecture", []],
+      ["Tuesday", "08:30", "10:00", "Object Oriented Programming", "SE-4", "Kalim Sattar(CS)", "lecture", []],
+      ["Tuesday", "10:00", "11:30", "Discrete Structures", "SE-4", "Ayesha Mubashra(CS)", "lecture", []],
+      ["Tuesday", "13:30", "15:00", "Expository Writing", "CS-6", "Qaisar Abbas (Hum)", "lecture", []],
+      ["Tuesday", "15:00", "16:30", "Pre-Calculas II(Medical)", "SE-1", "Bushra Khalid(Mth)", "lecture", []],
+      ["Thursday", "08:30", "10:00", "Object Oriented Programming", "CS-2", "Kalim Sattar(CS)", "lecture", []],
+      ["Thursday", "11:30", "13:00", "Civics and Community Engagement(2H)", "CS LAB-1", "Alina Bakht (Hum)", "extended", ["2Hrs"]],
+      ["Thursday", "15:00", "16:30", "Pre-Calculas II(Medical)", "SE-4", "Bushra Khalid(Mth)", "lecture", []],
+      ["Friday", "08:30", "11:30", "Object Oriented Programming-Lab", "SE LAB-2", "Kalim Sattar(CS)", "laboratory", []],
+      ["Friday", "11:30", "13:00", "Technical and Business Writing", "SE-2", "Ambreen Razaq(Hum)", "lecture", []]
+    ]},
+    {"page": 44, "section_id": "BES-FA26-1", "enrollment": null, "home_rooms": ["CS-11"], "lectures": [
+      ["Monday", "10:00", "11:30", "Functional English", "General Purpose Lab", "Atika Waqar(ES)", "lecture", []],
+      ["Monday", "13:30", "15:00", "Exploring Quanititative Skills", "R07 ( Near Photocopier )", "Sana Khalid(ES)", "lecture", []],
+      ["Tuesday", "10:00", "11:30", "Functional English", "CS-11", "Atika Waqar(ES)", "lecture", []],
+      ["Tuesday", "15:00", "16:30", "Exploring Quanititative Skills", "R02 (Admin)", "Sana Khalid(ES)", "lecture", []],
+      ["Wednesday", "08:30", "10:00", "Fundamentals of Sociology(2Hrs)", "CS-11", "Dr. Hafiz Rashad Javeed(ES)", "extended", ["2Hrs"]],
+      ["Wednesday", "11:30", "13:00", "Fundamentals of Biology(2Hrs)", "FYP-CS", "Dr. Iftikhar Ahmed (ES)", "extended", ["2Hrs"]],
+      ["Thursday", "08:30", "10:00", "Fahm-e-Quran-I", "R02 (Admin)", "Dr.Zain Ul Abidin (Hum)", "lecture", []],
+      ["Thursday", "10:00", "11:30", "Fahm-e-Quran-I", "R02 (Admin)", "Dr.Zain Ul Abidin (Hum)", "lecture", []],
+      ["Friday", "08:30", "11:30", "Fundamentals of Biology-Lab", "ES Lab-1", "Sunaina Abbas(ES)", "laboratory", []],
+      ["Friday", "11:30", "13:00", "Fundamentals of Philosophy(2Hrs)", "CS-10", "Dr. Amjad Farooq(ES)", "extended", ["2Hrs"]]
+    ]},
+    {"page": 52, "section_id": "BAG-SP25-4", "enrollment": 6, "home_rooms": ["ES Lab-1", "ES Lab-3", "General Purpose Lab"], "lectures": [
+      ["Monday", "08:30", "11:30", "Irrigation and Drainage Practices-Lab", "ES Lab-3", "Dr. Imran(ES)", "laboratory", []],
+      ["Monday", "11:30", "13:00", "Cell and Tissue Culture EGaPB-Lab", "CS-12", "Dr. M. Wakeel Rana(ES)", "laboratory", []],
+      ["Monday", "13:30", "15:00", "Weed Control Methods(2Cr)", "ES Lab-2", "Dr. Muhammad Akram(ES)", "lecture", ["2Cr"]],
+      ["Tuesday", "08:30", "11:30", "Weed Control Methods-Lab", "ES Lab-3", "Dr. Muhammad Akram(ES)", "laboratory", []],
+      ["Tuesday", "13:30", "15:00", "Analytical Techniques(2 Hrs.)", "CS-10", "Dr. Behzad Murtaza(ES)", "extended", ["2Hrs"]],
+      ["Wednesday", "08:30", "10:00", "Essentials of Food Science and Technology(2Cr)", "ES Lab-4", "Dr. Iftikhar Ahmed (ES)", "lecture", ["2Cr"]],
+      ["Wednesday", "11:30", "13:00", "Irrigation and Drainage Practices(2Cr)", "ES Lab-2", "Dr. Imran(ES)", "lecture", ["2Cr"]],
+      ["Wednesday", "13:30", "15:00", "Elementary Genetics and Plant Breeding(2Cr)", "ES Lab-2", "Dr.Muhammad Amjad(ES)", "lecture", ["2Cr"]],
+      ["Thursday", "08:30", "11:30", "Agro-Foresty,Range and Wildlife-Lab", "ES Lab-1", "Sana Khalid(ES)", "laboratory", []],
+      ["Thursday", "11:30", "13:00", "Agro-Foresty,Range and Wildlife(2Cr)", "R03 (Admin)", "Sana Khalid(ES)", "lecture", ["2Cr"]],
+      ["Thursday", "15:00", "16:30", "Cell and Tissue Culture EGaPB-Lab", "CS-14 (Old CS)", "Dr. M. Wakeel Rana(ES)", "laboratory", []],
+      ["Friday", "08:30", "11:30", "Essentials of Food Science and Technology-Lab", "ES Lab-5", "Dr. Iftikhar Ahmed (ES)", "laboratory", []],
+      ["Friday", "13:30", "16:30", "Analytical Techniques-Lab", "ES Lab-5", "Dr. Behzad Murtaza(ES)", "laboratory", []]
+    ]},
+    {"page": 76, "section_id": "BTY-FA23-7", "enrollment": 56, "home_rooms": ["R06/Th II (Admin)", "R01 (Admin)"], "lectures": [
+      ["Monday", "13:30", "16:30", "Essentials of Enzymology-Lab", "Bty- Lab", "Dr.Hafiz Faiq Saddique(Es)", "laboratory", []],
+      ["Tuesday", "08:30", "10:00", "Cell Signalling", "R06/Th II (Admin)", "Sobia Parveen(BTY)", "lecture", []],
+      ["Tuesday", "10:00", "11:30", "Agriculture Biotechnology", "R02 (Admin)", "Dr. Shehzad Mehmood(BTY)", "lecture", []],
+      ["Wednesday", "10:00", "11:30", "Health Biotechnology", "SE-7 (Old CS)", "Mazhar Saleem (BTY)", "lecture", []],
+      ["Wednesday", "13:30", "15:00", "Essentials of Enzymology(2Hrs)", "R03 (Admin)", "Dr.Hafiz Faiq Saddique(Es)", "extended", ["2Hrs"]],
+      ["Thursday", "08:30", "10:00", "Health Biotechnology", "R06/Th II (Admin)", "Mazhar Saleem (BTY)", "lecture", []],
+      ["Thursday", "10:00", "11:30", "Cell Signalling", "CS-14 (Old CS)", "Sobia Parveen(BTY)", "lecture", []],
+      ["Thursday", "13:30", "15:00", "Biothics and Safety", "R03 (Admin)", "Sania Farid (Bty)", "lecture", []],
+      ["Friday", "08:30", "10:00", "Agriculture Biotechnology", "R02 (Admin)", "Dr. Shehzad Mehmood(BTY)", "lecture", []],
+      ["Friday", "10:00", "11:30", "Biothics and Safety", "CS-9", "Sania Farid (Bty)", "lecture", []]
+    ]}
+  ]
+}

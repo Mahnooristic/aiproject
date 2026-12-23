@@ -1,0 +1,70 @@
+# Builds and tests everything on GitHub's runners, including the Android APK that the development environment
+# of this project could not build (no Android SDK / Flutter engine there). NOT run yet: first run happens when
+# the repository is pushed to GitHub. See docs/BUILD_APK.md.
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: supercharge/mongodb-github-action@1.12.0
+        with: { mongodb-version: "8.0", mongodb-replica-set: rs0 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: dart-lang/setup-dart@v1
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - name: Kotlin compiler for the JVM tests and the end-to-end device harness
+        run: echo "GRADLE_LIB=$(dirname "$(dirname "$(readlink -f "$(which gradle)")")")/lib" >> "$GITHUB_ENV"
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+      - run: pip install -r backend/requirements-dev.txt
+      - name: Python tests (real MongoDB replica set + Redis)
+        env:
+          TEST_MONGODB_URI: mongodb://127.0.0.1:27017/?replicaSet=rs0
+          TEST_REDIS_URL: redis://127.0.0.1:6379/15
+          DART_BIN: dart
+        run: python -m pytest -q --junitxml=test-results/pytest.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: backend-test-results, path: test-results/ }
+
+  android-apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: mobile_app }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - run: flutter --version
+      - run: flutter pub get
+      - name: Static analysis
+        run: flutter analyze --no-fatal-infos
+      - name: Widget tests
+        run: flutter test
+      - name: sta_core tests
+        working-directory: mobile_app/packages/sta_core
+        run: |
+          dart pub get
+          for t in sta_core uploads extraction timetables app reminders; do dart run test/${t}_test.dart; done
+      - name: Kotlin unit tests (share + reminder cores)
+        working-directory: mobile_app/android
+        run: ./gradlew :app:testDebugUnitTest
+      - name: Release APK (debug-signed unless key.properties is provided)
+        run: flutter build apk --release --dart-define-from-file=config/production.json
+      - uses: actions/upload-artifact@v4
+        with: { name: smart-timetable-ai-apk, path: mobile_app/build/app/outputs/flutter-apk/app-release.apk }

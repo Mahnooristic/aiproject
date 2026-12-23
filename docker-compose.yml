@@ -1,0 +1,60 @@
+# Smart Timetable AI - local / single-server stack.
+#
+#   MongoDB Atlas (recommended):   docker compose up --build -d
+#   Local MongoDB container:       docker compose --profile local-db up --build -d
+#                                  (and set MONGODB_URI=mongodb://mongo:27017/?replicaSet=rs0 in .env)
+services:
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    env_file: [.env]
+    environment:
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      STORAGE_DIR: /srv/storage
+    ports: ["8000:8000"]
+    volumes: [uploads:/srv/storage]
+    depends_on:
+      redis: { condition: service_healthy }
+    restart: unless-stopped
+
+  worker:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    env_file: [.env]
+    environment:
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      STORAGE_DIR: /srv/storage
+    command: ["celery", "-A", "app.workers.celery_app", "worker", "--loglevel=info", "--concurrency=2"]
+    volumes: [uploads:/srv/storage]
+    depends_on:
+      redis: { condition: service_healthy }
+    healthcheck: { disable: true }
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:8.0
+    profiles: [local-db]
+    # Single-node replica set: needed for multi-document transactions (MongoDB Atlas always has one).
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    ports: ["127.0.0.1:27017:27017"]
+    volumes: [mongo:/data/db]
+    healthcheck:
+      # initiates the replica set on first start, then reports healthy once this node is primary
+      test: ["CMD", "mongosh", "--quiet", "--eval",
+             "try { rs.status().ok } catch (e) { rs.initiate({_id: 'rs0', members: [{_id: 0, host: 'mongo:27017'}]}).ok }"]
+      interval: 10s
+      timeout: 10s
+      start_period: 20s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  uploads:
+  mongo:

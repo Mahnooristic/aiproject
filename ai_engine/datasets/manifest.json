@@ -1,0 +1,286 @@
+[
+  {
+    "file": "CUI_Central_Timetable_Undergraduate_RV-4_Fall-2026.pdf",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "The supplied COMSATS Vehari Centralized Timetable Fall-2026 (V-4), 80 pages"
+  },
+  {
+    "file": "positive/comsats_bcs_fa26_1a_page.pdf",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "Page 1 of the real COMSATS timetable (section BCS-FA26-1A)"
+  },
+  {
+    "file": "positive/comsats_bse_section_pages.pdf",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "Pages 21-31 (all BSE sections) of the real timetable"
+  },
+  {
+    "file": "positive/comsats_page_screenshot.png",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "Page 1 rendered as a phone screenshot (110 dpi)"
+  },
+  {
+    "file": "positive/comsats_page_phone_photo.jpg",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "Page 7 (BCS-SP25-4A) as a slightly tilted, noisy phone photo"
+  },
+  {
+    "file": "positive/personal_timetable_bcs_fa26_1a.xlsx",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": true,
+    "description": "Personal weekly timetable (days down, time slots across)"
+  },
+  {
+    "file": "positive/personal_timetable_bcs_fa26_1a.csv",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": true,
+    "description": "The same timetable as CSV, without any heading"
+  },
+  {
+    "file": "positive/timetable_days_as_columns.xls",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": true,
+    "description": "Legacy Excel with days as columns and times down the side"
+  },
+  {
+    "file": "positive/comsats_page_sideways_photo.jpg",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "Page 41 (BAF-FA24-5) photographed sideways (rotated 90 degrees)"
+  },
+  {
+    "file": "positive/other_university_class_schedule.pdf",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": false,
+    "description": "Another university's class schedule (abbreviated days, 24-hour times)"
+  },
+  {
+    "file": "positive/timetable_24h_abbreviations.csv",
+    "set": "positive",
+    "expected": [
+      "valid"
+    ],
+    "synthetic": true,
+    "description": "CSV with 3-letter days, 24-hour periods and course codes"
+  },
+  {
+    "file": "negative/assignment_programming_fundamentals.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Assignment with the university name, a section, a course code, a teacher, a weekday and a time"
+  },
+  {
+    "file": "negative/assignment_scan.jpg",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Photo/scan of an assignment sheet (OCR)"
+  },
+  {
+    "file": "negative/book_introduction_to_algorithms.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Eight pages of a textbook"
+  },
+  {
+    "file": "negative/invoice_stationery.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Supplier invoice"
+  },
+  {
+    "file": "negative/fee_challan_fall2026.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "COMSATS fee challan for Fall 2026 (university, semester, registration number)"
+  },
+  {
+    "file": "negative/result_card_spring2026.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Result card with courses, credit hours and grades"
+  },
+  {
+    "file": "negative/unrelated_news_article.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "News article (unrelated PDF)"
+  },
+  {
+    "file": "negative/sales_report.xlsx",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "General Excel sheet: sales by region"
+  },
+  {
+    "file": "negative/household_budget.xls",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "General legacy Excel sheet: household budget"
+  },
+  {
+    "file": "negative/contacts.csv",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Unrelated CSV: contact list"
+  },
+  {
+    "file": "negative/stock_prices.csv",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Unrelated CSV: daily stock prices"
+  },
+  {
+    "file": "negative/random_landscape_photo.jpg",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Random photo (landscape), no text"
+  },
+  {
+    "file": "negative/random_shapes.png",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Random image with drawn rectangles (a grid-like picture)"
+  },
+  {
+    "file": "negative/academic_calendar_fall2026.pdf",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Academic calendar: university, semester and weekdays, but no class times"
+  },
+  {
+    "file": "negative/chat_screenshot.png",
+    "set": "negative",
+    "expected": [
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Screenshot of a chat (text, but no timetable)"
+  },
+  {
+    "file": "ambiguous/exam_datesheet_fall2026.pdf",
+    "set": "ambiguous",
+    "expected": [
+      "uncertain",
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "Exam date sheet: weekdays, times and courses, but not a class timetable"
+  },
+  {
+    "file": "ambiguous/office_meeting_schedule.xlsx",
+    "set": "ambiguous",
+    "expected": [
+      "uncertain",
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "A weekly office schedule: weekday \u00d7 time table, but nothing academic"
+  },
+  {
+    "file": "ambiguous/blank_timetable_template.csv",
+    "set": "ambiguous",
+    "expected": [
+      "uncertain",
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "An empty timetable template (no subjects, rooms or sections)"
+  },
+  {
+    "file": "ambiguous/university_bus_timetable.pdf",
+    "set": "ambiguous",
+    "expected": [
+      "uncertain",
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "University bus timetable: weekdays, times and 'timetable', but no classes"
+  },
+  {
+    "file": "ambiguous/blurry_timetable_photo.jpg",
+    "set": "ambiguous",
+    "expected": [
+      "uncertain",
+      "invalid"
+    ],
+    "synthetic": true,
+    "description": "A badly blurred, low-resolution photo of a timetable page"
+  }
+]

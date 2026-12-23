@@ -1,0 +1,88 @@
+Analyzing sta_core...
+No issues found!
+== test/sta_core_test.dart
+sta_core tests
+  ok   development defaults to the emulator host
+  ok   production requires https and strips trailing slash
+  ok   invalid environment or URL is rejected
+  ok   parses a success envelope
+  ok   parses an error envelope
+  ok   rejects non-envelope bodies
+  ok   ApiException from validation envelope
+  ok   ApiException status mapping
+  ok   server errors include the request id for support
+  ok   non-envelope error body (e.g. proxy HTML page)
+  ok   ready status parsing
+  ok   server info parsing
+  ok   request ids are 32 hex chars and unique
+  ok   decodeApiResponse returns data for success envelopes, whatever the status
+  ok   decodeApiResponse throws ApiException for error envelopes and junk
+  ok   decodeApiResponse rejects success without data for non-nullable T
+  ok   validators: names, email, username
+  ok   validators: password policy
+  ok   validators: student academic fields
+  ok   StoredSession map round trip
+  ok   route policy: unknown -> splash
+  ok   route policy: signed out
+  ok   route policy: signed in but unverified is confined to verify-email
+  ok   route policy: signed in and verified never sees auth screens
+
+24 passed, 0 failed
+== test/uploads_test.dart
+upload / share tests
+  ok   SharedFile parses the Android channel map
+  ok   SharedFile rejects malformed maps
+  ok   client precheck mirrors server limits
+  ok   ShareBatch parses accepted, rejected and already pending
+  ok   inbox: current is the latest share batch; choosing one discards the others
+  ok   inbox: re-sharing a pending file makes it the current share
+  ok   route policy: a pending share while signed out goes to login and resumes after login
+  ok   upload error messages and retryability
+  ok   UploadInfo parses the server response
+  ok   validation result parsing: invalid, uncertain, valid; activation only for valid
+  ok   upload sends the private copy with checksum and origin fields
+  ok   expired access token during upload: refresh once and resend the file
+  ok   duplicate answer (200) is returned as an upload with duplicate=true
+  ok   signed out: upload fails with not_authenticated and nothing is sent
+  ok   too large or cancelled before start: nothing is sent
+  ok   server rejection surfaces the code and message
+  ok   upload ids are validated before building URLs
+
+17 passed, 0 failed
+== test/extraction_test.dart
+  ok   extraction summary and progress parsing
+  ok   activation gate: an extraction that failed its checks, or a non-valid verdict, never activates
+  ok   failure stage chooses the message
+  ok   preview parsing keeps a two-slot lab as one record and missing values as null
+  ok   getPreview encodes the section and rejects bad ids before any request
+
+5 passed, 0 failed
+== test/timetables_test.dart
+  ok   match parsing: candidates, multiple choice for faculty
+  ok   timetable parsing: one session for a two-slot lab, missing values stay null, edits visible
+  ok   requests: draft with chosen keys, edit, confirm; bad ids never reach the network
+  ok   Phase 07: version check with differences, Replace flags, Keep Current, history
+  ok   error texts
+
+5 passed, 0 failed
+== test/app_test.dart
+  ok   a two-slot lab is ONE continuous block on the day grid
+  ok   overlapping classes get side-by-side lanes; touching ones do not
+  ok   day navigation: Monday–Friday, today first, weekend only when used
+  ok   countdown and duration texts
+  ok   upload workflow stages follow the server state
+  ok   dashboard: next class with server times, clock offset, today with one lab card
+  ok   notifications and assistant: parsing and requests
+
+7 passed, 0 failed
+== test/reminders_test.dart
+  ok   plan: parsed with one item per class; the lab is one item; next is the soonest
+  ok   preferences: read and update send only what changed
+  ok   sync: the phone gets exactly the server plan, for the signed-in user only
+  ok   sync: a plan of another account is refused and nothing on the phone changes
+  ok   sync: offline keeps the alarms the phone already has
+  ok   sync: reminders switched off empties only this user; sign-out cancels only this user
+  ok   sync: concurrent calls share one run
+  ok   permission denied: the result and the status line say so
+
+8 passed, 0 failed

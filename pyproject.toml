@@ -1,0 +1,16 @@
+[project]
+name = "smart-timetable-ai"
+version = "0.1.0"
+description = "AI-powered university timetable extraction and personal scheduling (backend, AI engine, database)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "backend"]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+  "mongodb: needs a real MongoDB (TEST_MONGODB_URI)",
+  "redis: needs a real Redis server (TEST_REDIS_URL)",
+]
+filterwarnings = ["ignore::DeprecationWarning"]

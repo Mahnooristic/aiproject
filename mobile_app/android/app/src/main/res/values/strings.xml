@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown in Android's share sheet next to the app icon. -->
+    <string name="share_target_label">Smart Timetable AI</string>
+</resources>
